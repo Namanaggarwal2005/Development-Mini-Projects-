@@ -1,0 +1,75 @@
+/* Reset + base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #FFE9EF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+.first {
+  max-width: 900px;
+  width: 90%;
+  padding: 50px 40px;
+  background: #fff8dc;
+  border: 2px dashed #000;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.first:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.2);
+}
+
+/* Quote text */
+#myQuote {
+  font-size: 1.8rem;
+  color: #ff5f8f;
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+/* Button */
+#myButton {
+  padding: 14px 34px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: linear-gradient(135deg, #ff5f8f, #ff85a2);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(255, 95, 143, 0.4);
+  transition: all 0.25s ease;
+}
+
+#myButton:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 30px rgba(255, 124, 95, 0.55);
+}
+
+#myButton:active {
+  transform: scale(0.96);
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  #myQuote {
+    font-size: 1.4rem;
+  }
+
+  .first {
+    padding: 35px 25px;
+  }
+}
