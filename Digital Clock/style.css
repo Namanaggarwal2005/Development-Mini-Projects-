@@ -1,0 +1,28 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Page background */
+body {
+  height: 100vh;
+  background-color: #0F172A; /* solid dark background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Clock container */
+#time {
+  padding: 30px 60px;
+  background-color: #020617;
+  color: #22D3EE;
+  font-size: 4rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
